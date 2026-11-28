@@ -1,6 +1,6 @@
 # Olá, eu sou João Pedro 
 
-Este perfil reúne projetos de estudo e desenvolvimento com foco em Python, análise de dados e soluções práticas.
+Sou estudante do 7º período de Engenharia de Software e busco estágio em TI. Tenho interesse em back-end e análise de dados. Aqui estão meus projetos de estudo e soluções práticas em Python.
 
 ## Projetos em destaque
 
