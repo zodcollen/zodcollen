@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou João Pedro 👋
 
-<!--
-**zodcollen/zodcollen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Este perfil reúne projetos de estudo e desenvolvimento com foco em Python, análise de dados e soluções práticas.
 
-Here are some ideas to get you started:
+## Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Relatório Viveiro](https://github.com/zodcollen/relatorio_viveiro) — automação de relatórios do Viveiro Municipal Chico Flor.
+- [Análise Exploratória de Dados](https://github.com/zodcollen/analise-exploratoria-dados) — exercícios e estudos de análise exploratória com Python.
+- [Movie Ratings Analysis](https://github.com/zodcollen/movie-ratings-analysis-pandas) — análise de avaliações de filmes com Python e Pandas.
+
+## Tecnologias
+
+Python · Pandas · Jupyter Notebook
+
+Obrigado pela visita!
