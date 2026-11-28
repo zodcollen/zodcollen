@@ -1,4 +1,4 @@
-# Olá, eu sou João Pedro 👋
+# Olá, eu sou João Pedro 
 
 Este perfil reúne projetos de estudo e desenvolvimento com foco em Python, análise de dados e soluções práticas.
 
